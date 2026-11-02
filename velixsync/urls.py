@@ -5,9 +5,9 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.shortcuts import render, redirect
 
-admin.site.site_header = "VelixSync Administration"
-admin.site.site_title = "VelixSync Admin Portal"
-admin.site.index_title = "Welcome to VelixSync Admin Portal"
+admin.site.site_header = "VelifyTrades Administration"
+admin.site.site_title = "VelifyTrades Admin Portal"
+admin.site.index_title = "Welcome to VelifyTrades Admin Portal"
 
 
 from app.auth_views import (
