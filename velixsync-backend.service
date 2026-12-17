@@ -1,5 +1,5 @@
 [Unit]
-Description=VelixSync Django Backend (Gunicorn)
+Description=VelifyTradesPro Django Backend (Gunicorn)
 After=network.target
 
 [Service]
